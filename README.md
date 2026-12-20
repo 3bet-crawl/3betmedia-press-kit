@@ -5,7 +5,7 @@ Logos, brand colours, services and contact for [3betmedia](https://3betmedia.com
 3betmedia creates UGC, AI content and clips, and partners with KOLs, influencers and streamers to reach the right audience, build trust and drive sign-ups.
 
 - Website: https://3betmedia.com/
-- Press kit page: https://bitmamba24.github.io/3betmedia-press-kit/
+- Press kit page: https://3bet-crawl.github.io/3betmedia-press-kit/
 - Contact: info@3betmedia.com
 
 ## Assets
